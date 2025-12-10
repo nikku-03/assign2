@@ -1,0 +1,6 @@
+EquipID,description,Plant,Status
+100001,Filling Line 1-PET Bottles,IN01,ACTIVE
+100002,Shrink Wrap Machine,IN01,ACTIVE
+200001,Boiler Unit,IN02,ACTIVE
+300001,Conveyor Belt A,IN03,MAINT
+300002,Labeling Machine,IN03,ACTIVE
